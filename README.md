@@ -734,16 +734,3 @@ If FlowHopper is useful to you:
 **[Try FlowHopper →](https://flowhopper.com)**
 
 Simulate realistic API workflows without waiting for the backend.
-
-```
-
-### One important correction before you commit
-
-I deliberately used **`https://flowhopper.com`** for the public product and kept **`X-StateFlow-Session`** and `/mock/{projectSlug}/{path}` because those are part of the architecture you've already defined. :contentReference[oaicite:1]{index=1}
-
-However, I would **not publish the example scenario JSON as an exact public API contract yet** unless that JSON matches your current implementation. The uploaded material establishes that scenarios drive the behavior, but it does not establish the complete production JSON schema. So that section should be replaced with your actual schema once we verify it.
-
-Also, for the public GitHub README, I'd recommend **removing the "Roadmap" section if you don't want competitors to see your planned features**.
-
-**For now, paste this entire README, commit it, and then we'll improve the top section with badges + a screenshot/demo.**
-```
