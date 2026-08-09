@@ -1,10 +1,4 @@
-Yes. Since this is the **public `flowhopper` repository**, I would make the README both a technical introduction and a developer acquisition page.
 
-I’ve kept the core behavior aligned with your existing design: scenarios drive API behavior, clients interact through HTTP requests, and `X-StateFlow-Session` maintains state across requests. 
-
-You can **replace your entire `README.md` with this**:
-
-````markdown
 # FlowHopper
 
 ### Stateful API mocking for realistic workflow and frontend testing.
